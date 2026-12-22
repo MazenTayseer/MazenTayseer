@@ -1,6 +1,14 @@
-<h1 align="center">Hi, I'm Mazen</h1>
+Software engineer who likes building useful apps and contributing to open source.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mazentayseer&column=9" alt="mazentayseer" /></a> </p>
+### Apps
 
-- A Software Engineer.
-- Email me at **mazen_tayseer@icloud.com**
+- **[Roomy](https://github.com/MazenTayseer/Roomy)**: AI-assisted disk cleanup for macOS
+
+### Open source contributions
+
+- **[rscode](https://github.com/rokartur/rscode)**: VS Code rebuilt in Rust
+- **[klustr](https://github.com/SametKUM/klustr)**: Kubernetes desktop client
+
+### Contact
+
+[mazen_tayseer@icloud.com](mailto:mazen_tayseer@icloud.com)
