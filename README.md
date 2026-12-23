@@ -2,7 +2,7 @@ Software engineer who likes building useful apps and contributing to open source
 
 ### Apps
 
-- **[Roomy](https://github.com/MazenTayseer/Roomy)**: AI-assisted disk cleanup for macOS
+- **[Tidybara](https://tidybara.pages.dev)**: free, open source Mac disk cleaner with an AI helper ([code](https://github.com/MazenTayseer/tidybara))
 
 ### Open source contributions
 
