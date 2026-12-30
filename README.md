@@ -2,7 +2,7 @@ Software engineer who likes building useful apps and contributing to open source
 
 ### Apps
 
-- **[Tidybara](https://tidybara.pages.dev)**: free, open source Mac disk cleaner with an AI helper ([code](https://github.com/MazenTayseer/tidybara))
+- **[Dustpanda](https://dustpanda.pages.dev)**: free, open source Mac disk cleaner with an AI helper ([code](https://github.com/MazenTayseer/dustpanda))
 
 ### Open source contributions
 
